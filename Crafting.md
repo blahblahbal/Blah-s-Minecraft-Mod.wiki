@@ -21,28 +21,16 @@ The layout of the Catalyzer is as such:
 
 The recipes are as follows, with the slots referencing the slot numbers in the image above.
 
-Coal Block in Slot 1, Sulphur in Slot 2, Lava Bucket in Slot 3 gives 1 Diamond.
-
-Coal in Slot 1, Sulphur in Slot 2 give 1 Oak Wood
-
-Clay Block in Slot 1, Sulphur in Slot 2 gives 1 Bricks
-
-Sand Block in Slot 1, Sulphur in Slot 2 gives 1 Red Sand Block
-
-Red Sand Block in Slot 1, Sulphur in Slot 2 gives 1 Sand Block
-
-Cobblestone in Slot 1, Sulphur in Slot 2 gives 1 End Stone
-
-End Stone in Slot 1, Sulphur in Slot 2 gives 1 Cobblestone
-
-Wheat Seeds -> Melon Seeds -> Pumpkin Seeds, with Sulphur in Slot 2 (loops)
-
-Obsidian in Slot 1, Sulphur in Slot 2, Gunpowder in Slot 3 gives 1 Bedrock
-
-Oak Log -> Birch Log -> Spruce Log -> Jungle Log -> Acacia Log -> Dark Oak Log, with Sulphur in Slot 2 (loops)
-
-Any Log in Slot 1, Sulphur in Slot 2, Stone in Slot 3 gives 1 Petrified Wood
-
-Ruby -> Citrine -> Topaz -> Emerald -> Sapphire -> Amethyst, with Sulphur in Slot 2 (loops)
-
+Coal Block in Slot 1, Sulphur in Slot 2, Lava Bucket in Slot 3 gives 1 Diamond.<br>
+Coal in Slot 1, Sulphur in Slot 2 give 1 Oak Wood<br>
+Clay Block in Slot 1, Sulphur in Slot 2 gives 1 Bricks<br>
+Sand Block in Slot 1, Sulphur in Slot 2 gives 1 Red Sand Block<br>
+Red Sand Block in Slot 1, Sulphur in Slot 2 gives 1 Sand Block<br>
+Cobblestone in Slot 1, Sulphur in Slot 2 gives 1 End Stone<br>
+End Stone in Slot 1, Sulphur in Slot 2 gives 1 Cobblestone<br>
+Wheat Seeds -> Melon Seeds -> Pumpkin Seeds, with Sulphur in Slot 2 (loops)<br>
+Obsidian in Slot 1, Sulphur in Slot 2, Gunpowder in Slot 3 gives 1 Bedrock<br>
+Oak Log -> Birch Log -> Spruce Log -> Jungle Log -> Acacia Log -> Dark Oak Log, with Sulphur in Slot 2 (loops)<br>
+Any Log in Slot 1, Sulphur in Slot 2, Stone in Slot 3 gives 1 Petrified Wood<br>
+Ruby -> Citrine -> Topaz -> Emerald -> Sapphire -> Amethyst, with Sulphur in Slot 2 (loops)<br>
 Saplings into the next Sapling following the pattern of Logs
