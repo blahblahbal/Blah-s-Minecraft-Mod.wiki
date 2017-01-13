@@ -8,17 +8,24 @@ Citrine Block<br>
 Citrine Ore<br>
 Clay Ore<br>
 End Stone Brick<br>
+Hardened Lava<br>
+Igneous Rock<br>
 Leather Block<br>
 Limestone Block<br>
 Limestone Ore<br>
+Magnetite<br>
 Nether Ice<br>
 Nether Wart Block<br>
 Obsidian Brick<br>
 Petrified Wood<br>
+Polished Igneous Rock<br>
+Polished Magnetite<br>
+Polished Saltrock<br>
 Prefab Sapling<br>
 Red Nether Brick<br>
 Ruby Block<br>
 Ruby Ore<br>
+Saltrock<br>
 Sapphire Block<br>
 Sapphire Ore<br>
 Sequoia Leaves<br>
