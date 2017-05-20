@@ -10,6 +10,10 @@ To craft a Tadanite Diamond:
 ## Obsidian Tools
 Obsidian Ingots are obtained by smelting a block of obsidian. Ingots are combined with sticks in the same way they are in vanilla to create the tools.
 
+## Lumite Tools
+Lumite is obtainable only by first catalyzing bedrock. Then, you will need to combine 3 Bedrock with 2 Blaze Rods in order to craft a Bedrock Pickaxe, which will be able to mine Lumite Ore. Smelt this ore, and you will obtain Lumite. To craft Lumite Tools, you must first craft Tadanite Tools. Shown below is the crafting recipes for Lumite Tools.
+![Lumite Tool Recipes](http://i.imgur.com/VJGJHsL.gif)
+
 ## Catalyzer
 The Catalyzer is a new crafting station in the mod. It is crafted with 3 Iron Ingots, 3 of any Planks, 2 Sulphur Blocks, and 1 Crafting Table like this:
 ![Catalyzer Recipe](http://i.imgur.com/6qBgPgn.gif)
@@ -33,8 +37,9 @@ Obsidian in Slot 1, Sulphur in Slot 2, Gunpowder in Slot 3 gives 1 Bedrock.<br>
 Oak Log -> Birch Log -> Spruce Log -> Jungle Log -> Acacia Log -> Dark Oak Log, with Sulphur in Slot 2 (loops).<br>
 Any Log in Slot 1, Sulphur in Slot 2, Stone in Slot 3 gives 1 Petrified Wood.<br>
 Ruby -> Citrine -> Topaz -> Emerald -> Sapphire -> Amethyst, with Sulphur in Slot 2 (loops).<br>
-Saplings into the next Sapling following the pattern of Logs.
+Saplings into the next Sapling following the pattern of Logs.<br>
+Lumite Block with Osborgnen Coal plus Sulphur Block = Catalytic Inverter
 
 ## Armor
-There are two sets of armor in the mod: Obsidian Armor and Tadanite Armor. Obsidian Armor grants the Fire Resistance buff as long as the entire set is equipped. Tadanite Armor grants 3 buffs: Fire Resistance II, Jump Boost II, and Speed II, as long as the entire set is equipped.
+There are three sets of armor in the mod: Obsidian Armor, Tadanite Armor and Lumite Armor. Obsidian Armor grants the Fire Resistance buff as long as the entire set is equipped. Tadanite Armor grants 3 buffs: Fire Resistance II, Jump Boost II, and Speed II, as long as the entire set is equipped. Lumite Armor grants 3 buff: Fire Resistance II, Saturation, and Jump Boost II.
 
