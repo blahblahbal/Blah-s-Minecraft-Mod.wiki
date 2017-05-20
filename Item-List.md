@@ -1,0 +1,51 @@
+### Items
+Acid Bucket<br>
+Amethyst<br>
+Catalytic Inverter<br>
+Citrine<br>
+Limestone<br>
+Lumite<br>
+Osborgnen Coal<br>
+Sapphire<br>
+Sulphur<br>
+Tadanite Crystal<br>
+Tadanite Diamond<br>
+Topaz
+### Armor
+Obsidian Helmet<br>
+Tadanite Helmet<br>
+Lumite Helmet<br>
+Obsidian Chestplate<br>
+Tadanite Chestplate<br>
+Lumite Chestplate<br>
+Obsidian Leggings<br>
+Tadanite Leggings<br>
+Lumite Leggings<br>
+Obsidian Boots<br>
+Tadanite Boots<br>
+Lumite Boots
+### Tools
+Obsidian Pickaxe<br>
+Tadanite Pickaxe<br>
+Lumite Pickaxe<br>
+Obsidian Shovel<br>
+Tadanite Shovel<br>
+Lumite Shovel<br>
+Obsidian Axe<br>
+Tadanite Axe<br>
+Lumite Axe<br>
+Obsidian Hoe<br>
+Tadanite Hoe<br>
+Lumite Hoe<br>
+Bedrock Pickaxe
+### Weapons
+Obsidian Sword<br>
+Tadanite Sword<br>
+Lumite Sword<br>
+Ruby Staff<br>
+Citrine Staff<br>
+Topaz Staff<br>
+Emerald Staff<br>
+Diamond Staff<br>
+Sapphire Staff<br>
+Amethyst Staff
