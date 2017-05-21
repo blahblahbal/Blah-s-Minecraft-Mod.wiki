@@ -1,4 +1,4 @@
-There are two Enchantments in the mod, Molten Touch and Pulverize.
+There are three Enchantments in the mod, Molten Touch, Pulverize, and Stepping.
 
 ## Molten Touch
 Molten Touch can be applied to tools. When a block is mined, it will smelt it. The following is a list of the blocks that have different drops when mined with a Molten Touch tool:
