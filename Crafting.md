@@ -5,7 +5,7 @@ Tadanite Tools craft like normal vanilla tools, with one exception: Sticks are r
 
 To craft a Tadanite Diamond:
 
-![Tadanite Diamond crafting](http://i.imgur.com/eEPiIej.png)
+![Tadanite Diamond crafting](http://i.imgur.com/df3rX1b.png)
 
 ## Obsidian Tools
 Obsidian Ingots are obtained by smelting a block of obsidian. Ingots are combined with sticks in the same way they are in vanilla to create the tools.
@@ -38,7 +38,7 @@ Oak Log -> Birch Log -> Spruce Log -> Jungle Log -> Acacia Log -> Dark Oak Log, 
 Any Log in Slot 1, Sulphur in Slot 2, Stone in Slot 3 gives 1 Petrified Wood.<br>
 Ruby -> Citrine -> Topaz -> Emerald -> Sapphire -> Amethyst, with Sulphur in Slot 2 (loops).<br>
 Saplings into the next Sapling following the pattern of Logs.<br>
-Lumite Block with Osborgnen Coal plus Sulphur Block = Catalytic Inverter
+Lumite Block in Slot 1, Sulphur Block in Slot 2, Osborgnen Coal in Slot 3 gives 1 Catalytic Inverter.
 
 ## Armor
 There are three sets of armor in the mod: Obsidian Armor, Tadanite Armor and Lumite Armor. Obsidian Armor grants the Fire Resistance buff as long as the entire set is equipped. Tadanite Armor grants 3 buffs: Fire Resistance II, Jump Boost II, and Speed II, as long as the entire set is equipped. Lumite Armor grants 3 buff: Fire Resistance II, Saturation, and Jump Boost II.
