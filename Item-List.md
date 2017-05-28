@@ -11,6 +11,17 @@ Sulphur<br>
 Tadanite Crystal<br>
 Tadanite Diamond<br>
 Topaz
+#### Dyes
+Bright Cyan Dye<br>
+Bright Red Dye<br>
+Bright Yellow Dye<br>
+Dark Orange Dye<br>
+Dark Red Dye<br>
+Dark Yellow Dye<br>
+Light Brown Dye<br>
+Pale Yellow Dye<br>
+Turquoise Dye<br>
+Yellow-Green Dye
 ### Armor
 Obsidian Helmet<br>
 Tadanite Helmet<br>
