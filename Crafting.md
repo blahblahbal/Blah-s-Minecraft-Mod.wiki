@@ -14,6 +14,10 @@ Obsidian Ingots are obtained by smelting a block of obsidian. Ingots are combine
 Lumite is obtainable only by first catalyzing bedrock. Then, you will need to combine 3 Bedrock with 2 Blaze Rods in order to craft a Bedrock Pickaxe, which will be able to mine Lumite Ore. Smelt this ore, and you will obtain Lumite. To craft Lumite Tools, you must first craft Tadanite Tools. Shown below is the crafting recipes for Lumite Tools.
 ![Lumite Tool Recipes](http://i.imgur.com/VJGJHsL.gif)
 
+## Lumite Armor
+Lumite Armor is crafted from Catalytic Inverters, Tadanite Armor, and Lumite. Here are the recipes:
+![Lumite Armor Recipes](https://i.imgur.com/i6WTOxW.gif)
+
 ## Catalyzer
 The Catalyzer is a new crafting station in the mod. It is crafted with 3 Iron Ingots, 3 of any Planks, 2 Sulphur Blocks, and 1 Crafting Table like this:
 ![Catalyzer Recipe](http://i.imgur.com/6qBgPgn.gif)
