@@ -28,6 +28,7 @@ Hardened Lava<br>
 Igneous Rock<br>
 Impervious Brick<br>
 Iron Ore (Tropics Stone Variant)<br>
+Lantern<br>
 Leather Block<br>
 Light Brown Wool<br>
 Limestone Block<br>
