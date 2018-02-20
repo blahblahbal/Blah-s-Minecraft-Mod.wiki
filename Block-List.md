@@ -5,9 +5,11 @@ Black Sandstone<br>
 Blaze Brick<br>
 Block of Amethyst<br>
 Block of Citrine<br>
+Block of Flint<br>
 Block of Ruby<br>
 Block of Sapphire<br>
 Block of Topaz<br>
+Block of Zircon<br>
 Bone Block<br>
 Bright Cyan Wool<br>
 Bright Red Wool<br>
@@ -28,6 +30,7 @@ Citrine Ore<br>
 Clay Ore<br>
 Coal Ore (Tropics Stone Variant)<br>
 Coconut<br>
+Conch Shell<br>
 Dark Orange Wool<br>
 Dark Red Wool<br>
 Dread Fence<br>
@@ -84,6 +87,7 @@ Ruby Ore<br>
 Ruby Ore (Tropics Stone Variant)<br>
 Saltrock<br>
 Sapphire Ore<br>
+Seashell<br>
 Sequoia Fence<br>
 Sequoia Fence Gate<br>
 Sequoia Leaves<br>
@@ -107,7 +111,8 @@ Tropic Stone Brick Stairs<br>
 Tropics Wood<br>
 Tropics Wood Planks<br>
 Turquoise Wool<br>
-Yellow-Green Wool
+Yellow-Green Wool<br>
+Zircon Ore
 
 ### Trivia
 Some of these blocks are in Minecraft 1.11.2.
