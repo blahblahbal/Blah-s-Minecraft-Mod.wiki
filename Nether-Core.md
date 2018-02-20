@@ -5,5 +5,5 @@ The Nether Core is a new dimension added by the mod. To get there, you must firs
 and then go to the Nether. Right click the Nether Core Key on any block, and it will create a Nether Core Portal.
 
 
-###Exploring
+### Exploring
 In the Nether Core, you will find Sulphur, Tadanite, and Lumite. Sulphur is quite common here. Tadanite and Lumite are rarer, however. You will also find hordes of Eskimo Zombies, and Ice Cubes. Frost Wood Trees are common, and Igloo Dungeons  are present as well.
