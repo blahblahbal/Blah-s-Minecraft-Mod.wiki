@@ -1,4 +1,9 @@
 The Nether Core is a new dimension added by the mod. To get there, you must first defeat the Wither. Then, craft a Nether Core Key:<br>
 ![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png) ![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png) ![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png)<br>
 ![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png) ![Nether Star](https://i.imgur.com/2MO1Hul.png) ![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png)<br>
-![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png) ![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png) ![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png)
+![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png) ![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png) ![Nether Ice](https://github.com/blahblahbal/Blah-s-Minecraft-Mod/blob/master/src/main/resources/assets/blahmod/textures/blocks/netherIce.png)<br>
+and then go to the Nether. Right click the Nether Core Key on any block, and it will create a Nether Core Portal.
+
+
+###Exploring
+In the Nether Core, you will find Sulphur, Tadanite, and Lumite. Sulphur is quite common here. Tadanite and Lumite are rarer, however. You will also find hordes of Eskimo Zombies, and Ice Cubes. Frost Wood Trees are common, and Igloo Dungeons  are present as well.
