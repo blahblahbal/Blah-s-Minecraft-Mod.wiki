@@ -3,6 +3,7 @@ Acid Bucket<br>
 Amethyst<br>
 Catalytic Inverter<br>
 Citrine<br>
+Coconut (Food item)<br>
 Limestone<br>
 Lumite<br>
 Mega Berry<br>
