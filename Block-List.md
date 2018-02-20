@@ -1,9 +1,13 @@
 ## Block List
-Amethyst Block<br>
 Amethyst Ore<br>
 Black Sand (Block)<br>
 Black Sandstone<br>
 Blaze Brick<br>
+Block of Amethyst<br>
+Block of Citrine<br>
+Block of Ruby<br>
+Block of Sapphire<br>
+Block of Topaz<br>
 Bone Block<br>
 Bright Cyan Wool<br>
 Bright Red Wool<br>
@@ -20,10 +24,10 @@ Cement Stairs<br>
 Cement Wall<br>
 Chiseled Black Sandstone<br>
 Chiseled Dread Sandstone<br>
-Citrine Block<br>
 Citrine Ore<br>
 Clay Ore<br>
 Coal Ore (Tropics Stone Variant)<br>
+Coconut<br>
 Dark Orange Wool<br>
 Dark Red Wool<br>
 Dread Fence<br>
@@ -63,6 +67,7 @@ Netherfrost<br>
 Netherfrost Brick<br>
 Nether Ice<br>
 Nether Ice Brick<br>
+Nether Ice Brick Stairs<br>
 Nether Wart Block<br>
 Obsidian Brick<br>
 Pale Yellow Wool<br>
@@ -75,11 +80,9 @@ Prefab Sapling<br>
 Quicksilver Block<br>
 Red Nether Bricks<br>
 Reinforced Glass<br>
-Ruby Block<br>
 Ruby Ore<br>
 Ruby Ore (Tropics Stone Variant)<br>
 Saltrock<br>
-Sapphire Block<br>
 Sapphire Ore<br>
 Sequoia Fence<br>
 Sequoia Fence Gate<br>
@@ -91,7 +94,6 @@ Sulphur Block<br>
 Sulphur Ore<br>
 Tadanite (Block)<br>
 Tadanite Ore<br>
-Topaz Block<br>
 Topaz Ore<br>
 Tropics Cobblestone<br>
 Tropics Fence<br>
