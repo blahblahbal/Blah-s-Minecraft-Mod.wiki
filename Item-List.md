@@ -5,12 +5,16 @@ Catalytic Inverter<br>
 Citrine<br>
 Limestone<br>
 Lumite<br>
+Mega Berry<br>
+Molten Ice Bucket<br>
+Nether Core Key<br>
 Osborgnen Coal<br>
 Sapphire<br>
 Sulphur<br>
 Tadanite Crystal<br>
 Tadanite Diamond<br>
-Topaz
+Topaz<br>
+Zircon
 #### Dyes
 Bright Cyan Dye<br>
 Bright Red Dye<br>
