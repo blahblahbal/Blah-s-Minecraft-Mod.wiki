@@ -11,11 +11,11 @@ To craft a Tadanite Diamond:
 Obsidian Ingots are obtained by smelting a block of obsidian. Ingots are combined with sticks in the same way they are in vanilla to create the tools.
 
 ## Lumite Tools
-Lumite is obtainable only by first catalyzing bedrock. Then, you will need to combine 3 Bedrock with 2 Blaze Rods in order to craft a Bedrock Pickaxe, which will be able to mine Lumite Ore, found in the Nether Core. Smelt this ore, and you will obtain Lumite. To craft Lumite Tools, you must first craft Tadanite Tools. Shown below is the crafting recipes for Lumite Tools (OUTDATED).
+Lumite is obtainable only by first catalyzing bedrock. Then, you will need to combine 3 Bedrock with 2 Blaze Rods in order to craft a Bedrock Pickaxe, which will be able to mine Lumite Ore, found in the Nether Core. Smelt this ore, and you will obtain Lumite. To craft Lumite Tools, you must first craft Tadanite Tools. Shown below is the crafting recipes for Lumite Tools.
 ![Lumite Tool Recipes](http://i.imgur.com/VJGJHsL.gif)
 
 ## Lumite Armor
-Lumite Armor is crafted from Catalytic Inverters, Tadanite Armor, and Lumite. Here are the recipes:
+Lumite Armor is crafted from Catalytic Inverters, Tadanite Armor, and Lumite. Here are the recipes (OUTDATED):
 ![Lumite Armor Recipes](https://i.imgur.com/i6WTOxW.gif)
 
 ## Catalyzer
