@@ -11,7 +11,7 @@ To craft a Tadanite Diamond:
 Obsidian Ingots are obtained by smelting a block of obsidian. Ingots are combined with sticks in the same way they are in vanilla to create the tools.
 
 ## Lumite Tools
-Lumite is obtainable only by first catalyzing bedrock. Then, you will need to combine 3 Bedrock with 2 Blaze Rods in order to craft a Bedrock Pickaxe, which will be able to mine Lumite Ore, found in the Nether Core. Smelt this ore, and you will obtain Lumite. To craft Lumite Tools, you must first craft Tadanite Tools. Shown below is the crafting recipes for Lumite Tools.
+Lumite is obtainable only by first catalyzing bedrock. Then, you will need to combine 3 Bedrock with 2 Blaze Rods in order to craft a Bedrock Pickaxe, which will be able to mine Lumite Ore, found in the Nether Core. Smelt this ore, and you will obtain Lumite. To craft Lumite Tools, you must first craft Tadanite Tools. Shown below is the crafting recipes for Lumite Tools (OUTDATED).
 ![Lumite Tool Recipes](http://i.imgur.com/VJGJHsL.gif)
 
 ## Lumite Armor
@@ -38,7 +38,7 @@ Red Sand Block in Slot 1, Sulphur in Slot 2 gives 1 Sand Block.<br>
 Cobblestone in Slot 1, Sulphur in Slot 2 gives 1 End Stone.<br>
 End Stone in Slot 1, Sulphur in Slot 2 gives 1 Cobblestone.<br>
 Wheat Seeds -> Melon Seeds -> Pumpkin Seeds, with Sulphur in Slot 2 (loops).<br>
-Obsidian in Slot 1, Sulphur in Slot 2, Gunpowder in Slot 3 gives 1 Bedrock.<br>
+Compressed Obsidian in Slot 1, Sulphur in Slot 2, Block of Flint in Slot 3 gives 1 Bedrock.<br>
 Oak Log -> Birch Log -> Spruce Log -> Jungle Log -> Acacia Log -> Dark Oak Log, with Sulphur in Slot 2 (loops).<br>
 Any Log in Slot 1, Sulphur in Slot 2, Stone in Slot 3 gives 1 Petrified Wood.<br>
 Ruby -> Citrine -> Topaz -> Emerald -> Sapphire -> Amethyst, with Sulphur in Slot 2 (loops).<br>
