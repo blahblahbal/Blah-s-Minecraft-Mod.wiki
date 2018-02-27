@@ -26,10 +26,12 @@ Cement Stairs<br>
 Cement Wall<br>
 Chiseled Black Sandstone<br>
 Chiseled Dread Sandstone<br>
+Chiseled Frost Sandstone<br>
 Citrine Ore<br>
 Clay Ore<br>
 Coal Ore (Tropics Stone Variant)<br>
 Coconut<br>
+Compressed Obsidian<br>
 Conch Shell<br>
 Dark Orange Wool<br>
 Dark Red Wool<br>
@@ -46,6 +48,8 @@ Ender Pearl Block<br>
 Frost Fence<br>
 Frost Fence Gate<br>
 Frost Leaves<br>
+Frost Sand<br>
+Frost Sandstone<br>
 Frost Sapling<br>
 Frost Wood<br>
 Frost Wood Planks<br>
@@ -129,6 +133,7 @@ Tropics Door<br>
 
 ### Slabs
 Black Sandstone Slab<br>
+Blaze Slab<br>
 Cedar Wood Slab<br>
 Diamond Slab<br>
 Dirt Slab<br>
@@ -136,6 +141,7 @@ Dread Sandstone Slab<br>
 Dread Wood Slab<br>
 Emerald Slab<br>
 End Stone Brick Slab<br>
+Frost Sandstone Slab<br>
 Frost Wood Slab<br>
 Gold Slab<br>
 Grass Slab<br>
@@ -144,6 +150,7 @@ Lapis Lazuli Slab<br>
 Leather Slab<br>
 Limestone Slab<br>
 Moss Stone Slab<br>
+Netherfrost Brick Slab<br>
 Obsidian Slab<br>
 Sequoia Wood Slab<br>
 Sulphur Slab<br>
@@ -152,14 +159,21 @@ Tropics Wood Slab<br>
 Uranium Slab<br>
 Wool Slab
 
+### Side Slabs
+There are Side Slabs for every slab added by the mod except for:<br>
+End Stone Bricks
+Leather
+Uranium
+Wool
+
 ### Fluids
 Acid<br>
 Molten Ice
 
-## Crafting Stations
+### Crafting Stations
 Catalyzer<br>
 Tadanite Smeltery
 
-## Unused Blocks
+### Unused Blocks
 Uranium Block<br>
 Uranium Ore
